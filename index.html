@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AI Study Buddy</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>📚 AI-Powered Study Buddy</h1>
+    <nav>
+      <button onclick="showSection('planner')">Planner</button>
+      <button onclick="showSection('quiz')">Quiz</button>
+      <button onclick="showSection('timer')">Pomodoro</button>
+      <button onclick="showSection('dashboard')">Dashboard</button>
+    </nav>
+  </header>
+
+  <!-- Planner -->
+  <section id="planner" class="active">
+    <h2>Smart Revision Planner</h2>
+    <input type="date" id="examDate" />
+    <textarea id="topics" placeholder="Enter topics separated by commas"></textarea>
+    <button onclick="generatePlan()">Generate Plan</button>
+    <div id="planOutput"></div>
+  </section>
+
+  <!-- Quiz -->
+  <section id="quiz">
+    <h2>Quick Quiz Generator</h2>
+    <textarea id="quizText" placeholder="Paste your notes here"></textarea>
+    <button onclick="generateQuiz()">Generate Quiz</button>
+    <div id="quizOutput"></div>
+  </section>
+
+  <!-- Pomodoro Timer -->
+ <section id="timer">
+  <h2>Pomodoro Timer</h2>
+  <div id="timerDisplay">25:00</div>
+  <button onclick="enableSound()">✅ Enable Sound</button>
+  <button onclick="startTimer()">▶ Start</button>
+  <button onclick="resetTimer()">⏹ Reset</button>
+  <button onclick="testSound()">🔊 Test Sound</button>
+</section>
+
+</section>
+
+  </section>
+
+  <!-- Dashboard -->
+  <section id="dashboard">
+    <h2>Progress Dashboard</h2>
+    <canvas id="progressChart"></canvas>
+  </section>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
